@@ -12,6 +12,7 @@ export interface AppConfig {
   redis: {
     host: string;
     port: number;
+    password?: string;
   };
   elasticsearch: {
     node: string;
@@ -42,6 +43,7 @@ export default (): AppConfig => ({
   redis: {
     host: process.env.REDIS_HOST ?? 'localhost',
     port: parseInt(process.env.REDIS_PORT ?? '6379', 10),
+    password: process.env.REDIS_PASSWORD || undefined,
   },
   elasticsearch: {
     node: process.env.ELASTICSEARCH_NODE ?? 'http://localhost:9200',

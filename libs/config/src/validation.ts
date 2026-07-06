@@ -15,6 +15,7 @@ export const validationSchema = Joi.object({
 
   REDIS_HOST: Joi.string().required(),
   REDIS_PORT: Joi.number().port().required(),
+  REDIS_PASSWORD: Joi.string().allow('').optional(),
 
   ELASTICSEARCH_NODE: Joi.string().uri().required(),
 
