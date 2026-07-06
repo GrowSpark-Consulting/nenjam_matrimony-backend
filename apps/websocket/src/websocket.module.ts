@@ -1,7 +1,8 @@
 import { Module } from '@nestjs/common';
 import { AppConfigModule } from '@app/config';
+import { PrismaModule } from '@app/database';
 
 @Module({
-  imports: [AppConfigModule],
+  imports: [AppConfigModule, PrismaModule],
 })
 export class WebsocketModule {}
