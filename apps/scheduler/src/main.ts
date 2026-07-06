@@ -5,4 +5,4 @@ async function bootstrap() {
   await NestFactory.createApplicationContext(SchedulerModule);
   console.log('Scheduler service started');
 }
-bootstrap();
+void bootstrap();

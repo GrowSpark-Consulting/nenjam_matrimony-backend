@@ -6,7 +6,7 @@
   "root": "apps/api",
   "compilerOptions": {
     "deleteOutDir": true,
-    "webpack": false,
+    "webpack": true,
     "tsConfigPath": "apps/api/tsconfig.app.json"
   },
   "projects": {
